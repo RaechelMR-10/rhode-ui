@@ -1,7 +1,11 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
+import './css/location.css';
+import './css/support.css';
+import './css/aboutus.css';
 import './css/nav.css'; 
+import './css/home.css'; 
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
